@@ -1,0 +1,9 @@
+# Unity / 团结引擎打包产物（不纳入版本控制）
+*.exe
+*.dll
+*_Data/
+MonoBleedingEdge/
+
+# 系统文件
+.DS_Store
+Thumbs.db
